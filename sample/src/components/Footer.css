@@ -59,3 +59,31 @@
     color: #9ca3af;
     font-size: 14px;
 }
+
+@media (max-width: 768px) {
+    .footer-content {
+        flex-wrap: wrap;
+        gap: 35px;
+    }
+
+    .footer-brand,
+    .footer-links,
+    .footer-social {
+        flex: 1 1 40%;
+    }
+}
+
+@media (max-width: 480px) {
+    .footer-content {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .footer {
+        padding: 35px 6% 20px;
+    }
+
+    .footer-bottom {
+        font-size: 12px;
+    }
+}
