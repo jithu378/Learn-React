@@ -3,6 +3,7 @@ import NavbarFunction from './components/Navbar'
 import Home from './components/Home'
 import Footer from './components/Footer'
 import Contact from './components/Contact'
+import About from './components/About'
 
 
 import {BrowserRouter, Routes, Route} from 'react-router-dom'
@@ -17,9 +18,16 @@ function App() {
         <Route path="/" element={<Home />}></Route>
       </Routes>
     </BrowserRouter>
+
     <BrowserRouter>
       <Routes>
         <Route path="/contact" element={<Contact />}></Route>
+      </Routes>
+    </BrowserRouter>
+
+    <BrowserRouter>
+      <Routes>
+        <Route path="/about" element={<About />}></Route>
       </Routes>
     </BrowserRouter>
 
