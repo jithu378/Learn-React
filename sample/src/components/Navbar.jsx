@@ -28,7 +28,7 @@ function NavbarFunction() {
                     </Nav>
 
                     {/* Profile Button */}
-                    <Button variant="info" className="fw-bold px-4 mt-3 mt-lg-0">
+                    <Button variant="info" className="fw-bold px-4 mt-3 mt-lg-0" href="/profile">
                         Profile
                     </Button>
 

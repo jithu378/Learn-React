@@ -5,6 +5,7 @@ import Footer from './components/Footer'
 import Contact from './components/Contact'
 import About from './components/About'
 import Projects from './components/Projects'
+import Profile from './components/Profile'
 
 
 import {BrowserRouter, Routes, Route} from 'react-router-dom'
@@ -20,6 +21,7 @@ function App() {
         <Route path="/contact" element={<Contact />}></Route>
         <Route path="/about" element={<About />}></Route>
         <Route path="/projects" element={<Projects />}></Route>
+        <Route path="/Profile" element={<Profile />}></Route>
       </Routes>
     </BrowserRouter>
 

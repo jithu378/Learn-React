@@ -28,19 +28,19 @@ function Footer() {
 
                         <ul className="list-unstyled">
                             <li className="mb-2">
-                                <a href="#home" className="text-secondary text-decoration-none">Home</a>
+                                <a href="/" className="text-secondary text-decoration-none">Home</a>
                             </li>
 
                             <li className="mb-2">
-                                <a href="#about" className="text-secondary text-decoration-none">About</a>
+                                <a href="/about" className="text-secondary text-decoration-none">About</a>
                             </li>
 
                             <li className="mb-2">
-                                <a href="#projects" className="text-secondary text-decoration-none">Projects</a>
+                                <a href="/projects" className="text-secondary text-decoration-none">Projects</a>
                             </li>
 
                             <li className="mb-2">
-                                <a href="#contact" className="text-secondary text-decoration-none">Contact</a>
+                                <a href="/contact" className="text-secondary text-decoration-none">Contact</a>
                             </li>
                         </ul>
                     </Col>
