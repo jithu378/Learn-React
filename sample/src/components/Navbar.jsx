@@ -10,7 +10,7 @@ function NavbarFunction() {
             <Container fluid>
 
                 {/* Logo */}
-                <Navbar.Brand href="#home" className="fw-bold fs-4">
+                <Navbar.Brand href="/" className="fw-bold fs-4">
                     JB <span className="text-info">DEVS</span>
                 </Navbar.Brand>
 
@@ -21,10 +21,10 @@ function NavbarFunction() {
                 <Navbar.Collapse id="jb-navbar">
 
                     <Nav className="mx-auto gap-lg-4">
-                        <Nav.Link href="#home">Home</Nav.Link>
+                        <Nav.Link href="/">Home</Nav.Link>
                         <Nav.Link href="#about">About</Nav.Link>
                         <Nav.Link href="#projects">Projects</Nav.Link>
-                        <Nav.Link href="#contact">Contact</Nav.Link>
+                        <Nav.Link href="/contact">Contact</Nav.Link>
                     </Nav>
 
                     {/* Profile Button */}

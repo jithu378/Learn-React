@@ -2,12 +2,27 @@ import './App.css'
 import NavbarFunction from './components/Navbar'
 import Home from './components/Home'
 import Footer from './components/Footer'
+import Contact from './components/Contact'
+
+
+import {BrowserRouter, Routes, Route} from 'react-router-dom'
 function App() {
 
   return (
     <>
     <NavbarFunction />
-    <Home />
+    
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<Home />}></Route>
+      </Routes>
+    </BrowserRouter>
+    <BrowserRouter>
+      <Routes>
+        <Route path="/contact" element={<Contact />}></Route>
+      </Routes>
+    </BrowserRouter>
+
     <Footer />
     </>
   )
