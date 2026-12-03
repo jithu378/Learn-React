@@ -4,6 +4,7 @@ import Home from './components/Home'
 import Footer from './components/Footer'
 import Contact from './components/Contact'
 import About from './components/About'
+import Projects from './components/Projects'
 
 
 import {BrowserRouter, Routes, Route} from 'react-router-dom'
@@ -16,18 +17,9 @@ function App() {
     <BrowserRouter>
       <Routes>
         <Route path="/" element={<Home />}></Route>
-      </Routes>
-    </BrowserRouter>
-
-    <BrowserRouter>
-      <Routes>
         <Route path="/contact" element={<Contact />}></Route>
-      </Routes>
-    </BrowserRouter>
-
-    <BrowserRouter>
-      <Routes>
         <Route path="/about" element={<About />}></Route>
+        <Route path="/projects" element={<Projects />}></Route>
       </Routes>
     </BrowserRouter>
 
