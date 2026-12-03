@@ -1,28 +1,43 @@
-import './Navbar.css'
+import Navbar from 'react-bootstrap/Navbar'
+import Nav from 'react-bootstrap/Nav'
+import Container from 'react-bootstrap/Container'
+import Button from 'react-bootstrap/Button'
 
 function NavbarFunction() {
 
     return (
-        <nav className="navbar">
+        <Navbar expand="lg" className="bg-dark navbar-dark py-3">
+            <Container fluid>
 
-            <div className="logo">
-                JB <span>DEVS</span>
-            </div>
+                {/* Logo */}
+                <Navbar.Brand href="#home" className="fw-bold fs-4">
+                    JB <span className="text-info">DEVS</span>
+                </Navbar.Brand>
 
-            <ul className="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
+                {/* Hamburger Toggle */}
+                <Navbar.Toggle aria-controls="jb-navbar" />
 
-            <button className="nav-btn">
-                Profile
-            </button>
+                {/* Navigation Links */}
+                <Navbar.Collapse id="jb-navbar">
 
-        </nav>
-    );
+                    <Nav className="mx-auto gap-lg-4">
+                        <Nav.Link href="#home">Home</Nav.Link>
+                        <Nav.Link href="#about">About</Nav.Link>
+                        <Nav.Link href="#projects">Projects</Nav.Link>
+                        <Nav.Link href="#contact">Contact</Nav.Link>
+                    </Nav>
+
+                    {/* Profile Button */}
+                    <Button variant="info" className="fw-bold px-4 mt-3 mt-lg-0">
+                        Profile
+                    </Button>
+
+                </Navbar.Collapse>
+
+            </Container>
+        </Navbar>
+    )
 
 }
 
-export default NavbarFunction;
+export default NavbarFunction
