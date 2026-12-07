@@ -6,7 +6,7 @@ import Button from 'react-bootstrap/Button'
 function NavbarFunction() {
 
     return (
-        <Navbar expand="lg" fixed="top" className="bg-dark navbar-dark py-3 shadow">
+        <Navbar expand="lg" sticky="top" className="bg-dark navbar-dark py-3 shadow">
             <Container fluid>
 
                 {/* Logo */}
