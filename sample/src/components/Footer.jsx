@@ -1,16 +1,12 @@
-import Container from 'react-bootstrap/Container'
-import Row from 'react-bootstrap/Row'
-import Col from 'react-bootstrap/Col'
+import Container from "react-bootstrap/Container";
+import Row from "react-bootstrap/Row";
+import Col from "react-bootstrap/Col";
 
 function Footer() {
-
     return (
         <footer className="bg-dark text-white mt-5 pt-5 pb-3">
-
             <Container fluid className="px-4 px-md-5">
-
                 <Row className="gy-4 pb-4">
-
                     {/* Brand */}
                     <Col xs={12} md={5}>
                         <h2 className="fw-bold">
@@ -28,19 +24,36 @@ function Footer() {
 
                         <ul className="list-unstyled">
                             <li className="mb-2">
-                                <a href="/" className="text-secondary text-decoration-none">Home</a>
+                                <a href="/" className="text-secondary text-decoration-none">
+                                    Home
+                                </a>
                             </li>
 
                             <li className="mb-2">
-                                <a href="/about" className="text-secondary text-decoration-none">About</a>
+                                <a
+                                    href="/about"
+                                    className="text-secondary text-decoration-none"
+                                >
+                                    About
+                                </a>
                             </li>
 
                             <li className="mb-2">
-                                <a href="/projects" className="text-secondary text-decoration-none">Projects</a>
+                                <a
+                                    href="/projects"
+                                    className="text-secondary text-decoration-none"
+                                >
+                                    Projects
+                                </a>
                             </li>
 
                             <li className="mb-2">
-                                <a href="/contact" className="text-secondary text-decoration-none">Contact</a>
+                                <a
+                                    href="/contact"
+                                    className="text-secondary text-decoration-none"
+                                >
+                                    Contact
+                                </a>
                             </li>
                         </ul>
                     </Col>
@@ -67,23 +80,17 @@ function Footer() {
                             LinkedIn
                         </a>
                     </Col>
-
                 </Row>
 
                 {/* Copyright */}
                 <div className="border-top border-secondary pt-3 text-center">
-
                     <p className="text-secondary small mb-0">
                         © 2026 JB Devs. All Rights Reserved.
                     </p>
-
                 </div>
-
             </Container>
-
         </footer>
-    )
-
+    );
 }
 
-export default Footer
+export default Footer;
