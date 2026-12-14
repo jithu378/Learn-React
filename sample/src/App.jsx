@@ -15,11 +15,11 @@ function App() {
   return (
     <>
     <NavbarFunction />
-    <Content />
     
     <BrowserRouter>
       <Routes>
         <Route path="/" element={<Home />}></Route>
+        <Route path='/content' element={<Content />}></Route>
         <Route path="/contact" element={<Contact />}></Route>
         <Route path="/about" element={<About />}></Route>
         <Route path="/projects" element={<Projects />}></Route>

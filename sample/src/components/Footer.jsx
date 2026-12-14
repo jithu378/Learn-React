@@ -4,7 +4,7 @@ import Col from "react-bootstrap/Col";
 
 function Footer() {
     return (
-        <footer className="bg-dark text-white mt-5 pt-5 pb-3">
+        <footer className="bg-dark text-white pt-5 pb-3">
             <Container fluid className="px-4 px-md-5">
                 <Row className="gy-4 pb-4">
                     {/* Brand */}
