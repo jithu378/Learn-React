@@ -6,6 +6,7 @@ import Contact from './components/Contact'
 import About from './components/About'
 import Projects from './components/Projects'
 import Profile from './components/Profile'
+import Content from './components/Form'
 
 
 import {BrowserRouter, Routes, Route} from 'react-router-dom'
@@ -14,6 +15,7 @@ function App() {
   return (
     <>
     <NavbarFunction />
+    <Content />
     
     <BrowserRouter>
       <Routes>
