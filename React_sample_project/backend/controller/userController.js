@@ -122,7 +122,7 @@ let refresh = ((req,res)=>{
 // Send the newly generated access token to the client
 res.status(200).json({
     massage : "Token refreshed sucessfully",
-    access : newAccessToken
+    accessToken : newAccessToken
 })
 })
 

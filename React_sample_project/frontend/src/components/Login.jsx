@@ -44,7 +44,7 @@ function Login() {
     
                 // Display the response received from the backend
                 console.log(res.data);
-                navigate("/home")
+                navigate("/viewBooks")
     
             }
             catch (error) {

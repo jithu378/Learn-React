@@ -8,7 +8,8 @@ const getBooks=(async(req,res)=>{
         error.statusCode=404
         throw error
     }
-    res.status(200).json({data})
+    res.status(200).json(data)
+    // res.status(200).json({data})
 })
 
 const addBook=(async(req,res)=>{
@@ -47,6 +48,7 @@ const getOneBook =(async(req,res)=>{
         throw error
     }
     res.status(200).json({data})
+    // res.status(200).json(data)
 })
 
 // update an existing book
@@ -72,7 +74,7 @@ const updateBook=(async(req,res)=>{
     books.stock=stock;
     // Replace the image path only if a new file was uploaded
     if(req.file){
-        books.image=`/uploads/${req.file.filename}`
+        books.image=`/uploads/book/${req.file.filename}`
     }
     await books.save() // Save the updated document
     res.status(200).json({
