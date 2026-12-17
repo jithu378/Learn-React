@@ -1,0 +1,190 @@
+/* =====================================
+   BOOKHAVEN - COMING SOON
+===================================== */
+
+.coming-soon-page {
+    min-height: 100vh;
+    background: #F7F5EF;
+    color: #17283F;
+    font-family: 'Inter', 'Segoe UI', sans-serif;
+}
+
+.coming-soon-content {
+    min-height: calc(100vh - 78px);
+    padding: 80px 10%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    position: relative;
+    overflow: hidden;
+}
+
+.coming-soon-decoration {
+    position: absolute;
+    right: 12%;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 350px;
+    height: 350px;
+    border: 1px solid rgba(23,40,63,0.12);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.coming-soon-decoration::before,
+.coming-soon-decoration::after {
+    content: "";
+    position: absolute;
+    border: 1px solid rgba(23,40,63,0.08);
+    border-radius: 50%;
+}
+
+.coming-soon-decoration::before {
+    inset: 30px;
+}
+
+.coming-soon-decoration::after {
+    inset: 65px;
+}
+
+.coming-soon-decoration span {
+    font-family: Georgia, serif;
+    font-size: 100px;
+    font-style: italic;
+    color: #D6B77A;
+    opacity: 0.8;
+}
+
+.coming-soon-label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #C16F4F;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    position: relative;
+    z-index: 1;
+}
+
+.coming-soon-label span {
+    width: 25px;
+    height: 1px;
+    background: #C16F4F;
+}
+
+.coming-soon-content h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(48px, 6vw, 76px);
+    font-weight: 400;
+    line-height: 1.08;
+    letter-spacing: -2px;
+    margin: 30px 0 20px;
+    position: relative;
+    z-index: 1;
+}
+
+.coming-soon-content h1 em {
+    color: #C16F4F;
+}
+
+.coming-soon-description {
+    max-width: 420px;
+    color: #777A75;
+    font-size: 13px;
+    line-height: 1.9;
+    position: relative;
+    z-index: 1;
+}
+
+.coming-soon-status {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 30px;
+    color: #92938B;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.3px;
+    position: relative;
+    z-index: 1;
+}
+
+.status-dot {
+    width: 7px;
+    height: 7px;
+    background: #C16F4F;
+    border-radius: 50%;
+    box-shadow: 0 0 0 4px rgba(193,111,79,0.12);
+}
+
+.coming-soon-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 25px;
+    margin-top: 35px;
+    padding: 16px 22px;
+    background: #17283F;
+    color: #FFFFFF;
+    text-decoration: none;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.3px;
+    border-radius: 3px;
+    transition: all 0.3s ease;
+    position: relative;
+    z-index: 1;
+}
+
+.coming-soon-button:hover {
+    background: #C16F4F;
+    color: #FFFFFF;
+}
+
+.coming-soon-button span {
+    font-size: 17px;
+}
+
+.coming-soon-footer {
+    position: absolute;
+    bottom: 30px;
+    left: 10%;
+    color: #A5A49A;
+    font-size: 8px;
+    letter-spacing: 1.5px;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 576px) {
+
+    .coming-soon-content {
+        min-height: calc(100vh - 70px);
+        padding: 65px 25px 90px;
+    }
+
+    .coming-soon-content h1 {
+        font-size: 49px;
+    }
+
+    .coming-soon-decoration {
+        width: 230px;
+        height: 230px;
+        right: -100px;
+        opacity: 0.5;
+    }
+
+    .coming-soon-decoration span {
+        font-size: 65px;
+    }
+
+    .coming-soon-footer {
+        left: 25px;
+        font-size: 7px;
+    }
+
+}
