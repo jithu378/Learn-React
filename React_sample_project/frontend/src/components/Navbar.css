@@ -1,0 +1,199 @@
+/* =====================================
+   BOOKHAVEN NAVBAR
+===================================== */
+
+.store-navbar {
+    height: 78px;
+    background: #17283F;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+}
+
+.store-navbar-inner {
+    height: 100%;
+    max-width: 1500px;
+    margin: auto;
+    padding: 0 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+/* BRAND */
+
+.store-logo {
+    color: #FFFFFF;
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.store-logo span {
+    font-weight: 400;
+}
+
+.store-logo b {
+    color: #D9825B;
+    font-size: 29px;
+}
+
+
+/* NAVIGATION LINKS */
+
+.store-nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.store-nav-links a {
+    color: #B9C6D2;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    text-decoration: none;
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+.store-nav-links a::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    left: 0;
+    bottom: -9px;
+    background: #D9825B;
+    transition: width 0.3s ease;
+}
+
+.store-nav-links a:hover,
+.store-nav-links a.active {
+    color: #D6B77A;
+}
+
+.store-nav-links a:hover::after,
+.store-nav-links a.active::after {
+    width: 100%;
+}
+
+
+/* ACCOUNT LINK */
+
+.store-nav-links .store-account-link {
+    border: 1px solid rgba(214,183,122,0.6);
+    color: #D6B77A;
+    padding: 12px 16px;
+    border-radius: 3px;
+}
+
+.store-nav-links .store-account-link::after {
+    display: none;
+}
+
+.store-nav-links .store-account-link:hover,
+.store-nav-links .store-account-link.active {
+    background: #D6B77A;
+    color: #17283F;
+}
+
+
+/* MOBILE MENU BUTTON */
+
+.store-menu-toggle {
+    display: none;
+    border: none;
+    background: transparent;
+    padding: 8px;
+    cursor: pointer;
+}
+
+.store-menu-toggle span {
+    display: block;
+    width: 24px;
+    height: 2px;
+    margin: 5px 0;
+    background: #F7F5EF;
+    transition: all 0.3s ease;
+}
+
+
+/* =====================================
+   TABLET
+===================================== */
+
+@media (max-width: 991px) {
+
+    .store-navbar-inner {
+        padding: 0 5%;
+    }
+
+    .store-menu-toggle {
+        display: block;
+        z-index: 1002;
+    }
+
+    .store-nav-links {
+        position: absolute;
+        top: 78px;
+        left: 0;
+        width: 100%;
+        background: #17283F;
+        padding: 15px 7% 25px;
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        border-top: 1px solid rgba(255,255,255,0.1);
+    }
+
+    .store-nav-links.show-menu {
+        display: flex;
+    }
+
+    .store-nav-links a {
+        padding: 16px 0;
+        border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .store-nav-links a::after {
+        display: none;
+    }
+
+    .store-nav-links .store-account-link {
+        margin-top: 15px;
+        text-align: center;
+    }
+
+}
+
+
+/* =====================================
+   MOBILE
+===================================== */
+
+@media (max-width: 576px) {
+
+    .store-navbar {
+        height: 70px;
+    }
+
+    .store-navbar-inner {
+        padding: 0 20px;
+    }
+
+    .store-logo {
+        font-size: 19px;
+    }
+
+    .store-nav-links {
+        top: 70px;
+    }
+
+}
