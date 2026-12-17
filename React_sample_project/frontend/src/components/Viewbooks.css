@@ -1,0 +1,509 @@
+/* =====================================
+   BOOKHAVEN - BOOK COLLECTION
+===================================== */
+
+.bookhaven-store {
+    min-height: 100vh;
+    background: #F7F5EF;
+    color: #17283F;
+    font-family: 'Inter', 'Segoe UI', sans-serif;
+}
+
+
+/* =====================================
+   NAVBAR
+===================================== */
+
+.store-navbar {
+    height: 78px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #17283F;
+}
+
+.store-logo {
+    color: #FFFFFF;
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-decoration: none;
+}
+
+.store-logo span {
+    font-weight: 400;
+}
+
+.store-logo b {
+    color: #D9825B;
+    font-size: 29px;
+}
+
+.store-nav-links {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.store-nav-links a {
+    color: #A9B7C5;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.store-nav-links a:hover,
+.store-nav-links a.active {
+    color: #D6B77A;
+}
+
+.store-nav-right {
+    color: #A9B7C5;
+    font-size: 8px;
+    letter-spacing: 1.5px;
+}
+
+
+/* =====================================
+   HERO SECTION
+===================================== */
+
+.store-hero {
+    min-height: 370px;
+    padding: 65px 10%;
+    background: #EAE5D9;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    overflow: hidden;
+}
+
+.store-hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.store-eyebrow {
+    color: #C16F4F;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+}
+
+.store-hero h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(45px, 5vw, 65px);
+    line-height: 1.08;
+    font-weight: 400;
+    letter-spacing: -1.5px;
+    margin: 20px 0;
+}
+
+.store-hero h1 span {
+    color: #C16F4F;
+    font-style: italic;
+}
+
+.store-hero-content p {
+    color: #777A75;
+    font-size: 13px;
+    line-height: 1.8;
+    max-width: 380px;
+}
+
+
+/* Hero decoration */
+
+.store-hero-decoration {
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    right: 10%;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.hero-circle {
+    position: absolute;
+    border-radius: 50%;
+    border: 1px solid rgba(23,40,63,0.12);
+}
+
+.hero-circle-one {
+    width: 320px;
+    height: 320px;
+    right: 0;
+    top: 35px;
+}
+
+.hero-circle-two {
+    width: 220px;
+    height: 220px;
+    right: 50px;
+    top: 85px;
+}
+
+.hero-decoration-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-family: Georgia, serif;
+    font-size: 25px;
+    line-height: 1.4;
+    font-style: italic;
+    text-align: center;
+    color: #17283F;
+}
+
+
+/* =====================================
+   BOOK COLLECTION
+===================================== */
+
+.store-collection {
+    padding: 75px 8%;
+}
+
+.collection-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    border-bottom: 1px solid #E2DED4;
+    padding-bottom: 25px;
+    margin-bottom: 35px;
+}
+
+.collection-eyebrow {
+    color: #C16F4F;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.collection-heading h2 {
+    font-family: Georgia, serif;
+    font-size: 38px;
+    font-weight: 400;
+    margin: 12px 0 0;
+}
+
+.collection-heading h2 span {
+    color: #C16F4F;
+    font-style: italic;
+}
+
+.collection-heading > p {
+    font-size: 9px;
+    color: #92938B;
+    letter-spacing: 1.5px;
+}
+
+
+/* =====================================
+   BOOK GRID
+===================================== */
+
+.book-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 28px;
+}
+
+
+/* =====================================
+   BOOK CARD
+===================================== */
+
+.store-book-card {
+    background: #FFFEFA;
+    border: 1px solid #EAE7DE;
+    border-radius: 5px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.store-book-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 30px rgba(23,40,63,0.09);
+}
+
+
+/* Book image */
+
+.store-book-image {
+    height: 250px;
+    padding: 20px;
+    background: #EEEAE1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.store-book-image img {
+    max-width: 100%;
+    max-height: 100%;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+.store-book-card:hover .store-book-image img {
+    transform: scale(1.04);
+}
+
+.book-stock-badge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    padding: 6px 9px;
+    background: #17283F;
+    color: #FFFFFF;
+    font-size: 7px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+
+/* Book details */
+
+.store-book-details {
+    padding: 18px;
+}
+
+.store-book-details h3 {
+    font-family: Georgia, serif;
+    font-size: 18px;
+    font-weight: 400;
+    color: #17283F;
+    margin-bottom: 20px;
+    min-height: 44px;
+}
+
+.store-book-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    border-top: 1px solid #EAE7DE;
+    padding-top: 14px;
+}
+
+.book-price-label {
+    color: #999990;
+    font-size: 8px;
+    letter-spacing: 1px;
+}
+
+.book-price {
+    font-size: 19px;
+    font-weight: 700;
+    color: #C16F4F;
+    margin: 4px 0 0;
+}
+
+.book-stock {
+    color: #85877F;
+    font-size: 8px;
+    letter-spacing: 0.5px;
+}
+
+
+/* =====================================
+   FOOTER
+===================================== */
+
+.store-footer {
+    min-height: 100px;
+    padding: 25px 8%;
+    background: #17283F;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.store-footer-logo {
+    color: #FFFFFF;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.store-footer p {
+    color: #A9B7C5;
+    font-size: 10px;
+    margin: 0;
+}
+
+.store-footer > span {
+    color: #8493A1;
+    font-size: 8px;
+    letter-spacing: 1.5px;
+}
+
+
+/* =====================================
+   TABLET
+===================================== */
+
+@media (max-width: 991px) {
+
+    .store-hero {
+        min-height: 330px;
+    }
+
+    .store-hero-decoration {
+        right: -100px;
+        opacity: 0.5;
+    }
+
+    .book-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .store-book-image {
+        height: 220px;
+    }
+
+}
+
+
+/* =====================================
+   MOBILE
+===================================== */
+
+@media (max-width: 576px) {
+
+    .store-navbar {
+        height: 70px;
+        padding: 0 20px;
+    }
+
+    .store-logo {
+        font-size: 18px;
+    }
+
+    .store-nav-links {
+        gap: 15px;
+    }
+
+    .store-nav-links a {
+        font-size: 8px;
+    }
+
+    .store-nav-right {
+        display: none;
+    }
+
+    .store-hero {
+        min-height: 310px;
+        padding: 45px 25px;
+    }
+
+    .store-hero h1 {
+        font-size: 45px;
+    }
+
+    .store-hero-content p {
+        font-size: 12px;
+    }
+
+    .store-hero-decoration {
+        right: -220px;
+        opacity: 0.25;
+    }
+
+    .store-collection {
+        padding: 50px 20px;
+    }
+
+    .collection-heading {
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .collection-heading h2 {
+        font-size: 31px;
+    }
+
+    .collection-heading > p {
+        font-size: 7px;
+        text-align: right;
+        margin-top: 10px;
+    }
+
+    .book-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+    }
+
+    .store-book-image {
+        height: 175px;
+        padding: 12px;
+    }
+
+    .store-book-details {
+        padding: 12px;
+    }
+
+    .store-book-details h3 {
+        font-size: 15px;
+        min-height: 40px;
+    }
+
+    .book-price {
+        font-size: 16px;
+    }
+
+    .book-stock {
+        font-size: 7px;
+    }
+
+    .store-footer {
+        flex-direction: column;
+        text-align: center;
+        padding: 30px 15px;
+    }
+
+}
+
+
+/* =====================================
+   EXTRA SMALL MOBILE
+===================================== */
+
+@media (max-width: 360px) {
+
+    .store-nav-links {
+        gap: 10px;
+    }
+
+    .store-nav-links a {
+        font-size: 7px;
+    }
+
+    .store-hero h1 {
+        font-size: 39px;
+    }
+
+    .book-grid {
+        gap: 10px;
+    }
+
+    .store-book-image {
+        height: 150px;
+    }
+
+    .store-book-details h3 {
+        font-size: 13px;
+    }
+
+}
