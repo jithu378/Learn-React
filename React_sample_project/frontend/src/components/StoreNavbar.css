@@ -3,23 +3,26 @@
 ===================================== */
 
 .store-navbar {
+    width: 100%;
     height: 78px;
     background: #17283F;
     position: sticky;
     top: 0;
     z-index: 1000;
-    width: 100%;
     box-shadow: 0 3px 15px rgba(0,0,0,0.08);
 }
 
 .store-navbar-inner {
+    width: 100%;
+    max-width: 1600px;
     height: 100%;
-    max-width: 1500px;
-    margin: auto;
+    margin: 0 auto;
     padding: 0 7%;
+
     display: flex;
     justify-content: space-between;
     align-items: center;
+    box-sizing: border-box;
 }
 
 
@@ -27,7 +30,7 @@
 
 .store-logo {
     color: #FFFFFF;
-    font-size: 22px;
+    font-size: 23px;
     font-weight: 800;
     letter-spacing: 2px;
     text-decoration: none;
@@ -40,29 +43,29 @@
 
 .store-logo b {
     color: #D9825B;
-    font-size: 29px;
+    font-size: 30px;
 }
 
 
-/* NAVIGATION LINKS */
+/* NAVIGATION */
 
 .store-nav-links {
     display: flex;
     align-items: center;
-    gap: 30px;
+    gap: 34px;
 }
 
 .store-nav-links a {
     color: #B9C6D2;
     font-size: 9px;
     font-weight: 700;
-    letter-spacing: 1.2px;
+    letter-spacing: 1.3px;
     text-decoration: none;
     position: relative;
     transition: color 0.3s ease;
 }
 
-.store-nav-links a::after {
+.store-nav-links a:not(.store-account-link)::after {
     content: "";
     position: absolute;
     width: 0;
@@ -84,17 +87,14 @@
 }
 
 
-/* ACCOUNT LINK */
+/* ACCOUNT BUTTON */
 
 .store-nav-links .store-account-link {
     border: 1px solid rgba(214,183,122,0.6);
     color: #D6B77A;
-    padding: 12px 16px;
+    padding: 13px 17px;
     border-radius: 3px;
-}
-
-.store-nav-links .store-account-link::after {
-    display: none;
+    transition: all 0.3s ease;
 }
 
 .store-nav-links .store-account-link:hover,
@@ -104,7 +104,7 @@
 }
 
 
-/* MOBILE MENU BUTTON */
+/* HAMBURGER */
 
 .store-menu-toggle {
     display: none;
@@ -144,13 +144,16 @@
         top: 78px;
         left: 0;
         width: 100%;
-        background: #17283F;
         padding: 15px 7% 25px;
+        background: #17283F;
+
         display: none;
         flex-direction: column;
         align-items: stretch;
         gap: 0;
+
         border-top: 1px solid rgba(255,255,255,0.1);
+        box-sizing: border-box;
     }
 
     .store-nav-links.show-menu {
@@ -189,7 +192,7 @@
     }
 
     .store-logo {
-        font-size: 19px;
+        font-size: 20px;
     }
 
     .store-nav-links {

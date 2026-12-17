@@ -3,6 +3,7 @@ import { useEffect, useState } from "react";
 import { BASEURL } from "../config";
 import { useNavigate } from "react-router-dom";
 import "./ViewBooks.css";
+import StoreNavbar from "./StoreNavbar";
 
 function ViewBooks() {
 
@@ -71,22 +72,7 @@ function ViewBooks() {
 
             {/* NAVBAR */}
 
-            <nav className="store-navbar">
-
-                <a href="/viewBooks" className="store-logo">
-                    BOOK<span>HAVEN</span><b>.</b>
-                </a>
-
-                <div className="store-nav-links">
-                    <a href="/viewBooks" className="active">BOOKS</a>
-                    <a href="/">ABOUT</a>
-                </div>
-
-                <div className="store-nav-right">
-                    <span>YOUR READING SPACE</span>
-                </div>
-
-            </nav>
+            <StoreNavbar />
 
 
             {/* HERO SECTION */}

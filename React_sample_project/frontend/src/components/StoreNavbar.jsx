@@ -9,12 +9,15 @@ function StoreNavbar() {
     const closeMenu = () => setMenuOpen(false);
 
     return (
-
         <nav className="store-navbar">
 
             <div className="store-navbar-inner">
 
-                <NavLink to="/viewBooks" className="store-logo" onClick={closeMenu}>
+                <NavLink
+                    to="/viewBooks"
+                    className="store-logo"
+                    onClick={closeMenu}
+                >
                     BOOK<span>HAVEN</span><b>.</b>
                 </NavLink>
 
@@ -32,10 +35,6 @@ function StoreNavbar() {
 
 
                 <div className={`store-nav-links ${menuOpen ? "show-menu" : ""}`}>
-
-                    <NavLink to="/viewBooks" onClick={closeMenu}>
-                        HOME
-                    </NavLink>
 
                     <NavLink to="/viewBooks" onClick={closeMenu}>
                         BOOKS
@@ -66,7 +65,6 @@ function StoreNavbar() {
             </div>
 
         </nav>
-
     );
 }
 

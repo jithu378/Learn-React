@@ -14,6 +14,10 @@ function App() {
           <Route path = "/" element={<Register/>}></Route>
           <Route path = "/login" element={<Login/>}></Route>
           <Route path = "/viewBooks" element={<ViewBooks/>}></Route>
+          <Route path="/categories" element={<ComingSoon />} />
+          <Route path="/about" element={<ComingSoon />} />
+          <Route path="/contact" element={<ComingSoon />} />
+          <Route path="/profile" element={<ComingSoon />} />
         </Routes>
       </BrowserRouter>
     </>
