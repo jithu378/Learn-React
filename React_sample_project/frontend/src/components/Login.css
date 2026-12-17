@@ -1,0 +1,808 @@
+/* =========================================
+   BOOKHAVEN - MIDNIGHT LIBRARY
+========================================= */
+
+.midnight-login-page {
+    min-height: 100vh;
+    min-height: 100svh;
+    background: #F7F5EF;
+    color: #17283F;
+    font-family: 'Inter', 'Segoe UI', sans-serif;
+    overflow-x: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.midnight-header {
+    height: 82px;
+    min-height: 82px;
+    padding: 0 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    /* SPLIT HEADER BACKGROUND */
+    background: linear-gradient(
+        to right,
+        #F7F5EF 50%,
+        #17283F 50%
+    );
+}
+
+.midnight-logo {
+    text-decoration: none;
+    color: #17283F;
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.midnight-logo span {
+    font-weight: 400;
+}
+
+.midnight-logo b {
+    color: #C16F4F;
+    font-size: 30px;
+}
+
+.midnight-header-right {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 9px;
+    letter-spacing: 1.2px;
+    color: #A9B7C5;
+}
+
+.midnight-header-right a {
+    color: #D6B77A;
+    text-decoration: none;
+    font-weight: 700;
+    transition: color 0.3s ease;
+}
+
+.midnight-header-right a:hover {
+    color: #FFFFFF;
+}
+
+
+/* =========================================
+   MAIN LAYOUT
+========================================= */
+
+.midnight-main {
+    flex: 1;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 0;
+}
+
+
+/* =========================================
+   LEFT SHOWCASE
+========================================= */
+
+.midnight-showcase {
+    background: #F7F5EF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 9%;
+    position: relative;
+    overflow: hidden;
+}
+
+.midnight-showcase::before {
+    content: "";
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    border: 1px solid rgba(23,40,63,0.07);
+    border-radius: 50%;
+    left: -230px;
+    top: -200px;
+}
+
+.midnight-showcase-content {
+    width: 100%;
+    max-width: 540px;
+    position: relative;
+    z-index: 1;
+}
+
+.midnight-eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #C16F4F;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+}
+
+.midnight-eyebrow span {
+    width: 25px;
+    height: 1px;
+    background: #C16F4F;
+}
+
+.midnight-showcase h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(48px, 5vw, 72px);
+    font-weight: 400;
+    line-height: 1.05;
+    letter-spacing: -2px;
+    margin: 30px 0 20px;
+    color: #17283F;
+}
+
+.midnight-showcase h1 span {
+    color: #C16F4F;
+    font-style: italic;
+}
+
+.midnight-description {
+    max-width: 380px;
+    font-size: 13px;
+    line-height: 1.9;
+    color: #777A75;
+}
+
+
+/* =========================================
+   BOOK DISPLAY
+========================================= */
+
+.midnight-book-display {
+    display: flex;
+    align-items: flex-end;
+    gap: 17px;
+    margin: 55px 0 45px;
+    padding-left: 12px;
+}
+
+.midnight-book {
+    width: 115px;
+    height: 155px;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+    overflow: hidden;
+    border-radius: 2px 6px 6px 2px;
+    box-shadow: 8px 13px 22px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease;
+}
+
+.midnight-book:hover {
+    transform: translateY(-10px);
+}
+
+.midnight-book-one {
+    background: #B96F50;
+    color: #FFF6E9;
+    transform: rotate(-6deg);
+}
+
+.midnight-book-two {
+    height: 175px;
+    background: #17283F;
+    color: #F7F5EF;
+    transform: rotate(2deg);
+}
+
+.midnight-book-three {
+    background: #D6B77A;
+    color: #283342;
+    transform: rotate(6deg);
+}
+
+.midnight-book-decoration {
+    position: absolute;
+    right: 7px;
+    top: 15px;
+    font-family: Georgia, serif;
+    font-size: 55px;
+    opacity: 0.12;
+}
+
+.midnight-book span {
+    font-size: 7px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.midnight-book strong {
+    font-family: Georgia, serif;
+    font-size: 15px;
+    line-height: 1.2;
+}
+
+.midnight-book small {
+    font-size: 6px;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+}
+
+
+/* Bottom text */
+
+.midnight-showcase-footer {
+    border-top: 1px solid #E1DED5;
+    padding-top: 15px;
+    display: flex;
+    justify-content: space-between;
+    color: #92938B;
+    font-size: 8px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+
+/* =========================================
+   RIGHT LOGIN SECTION
+========================================= */
+
+.midnight-login-section {
+    background: #17283F;
+    color: #F7F5EF;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 9%;
+    position: relative;
+    overflow: hidden;
+}
+
+.midnight-login-section::before {
+    content: "";
+    position: absolute;
+    width: 480px;
+    height: 480px;
+    border: 1px solid rgba(255,255,255,0.05);
+    border-radius: 50%;
+    right: -300px;
+    top: -250px;
+}
+
+.midnight-login-section::after {
+    content: "";
+    position: absolute;
+    width: 350px;
+    height: 350px;
+    border: 1px solid rgba(255,255,255,0.04);
+    border-radius: 50%;
+    left: -250px;
+    bottom: -200px;
+}
+
+
+/* =========================================
+   LOGIN CARD
+========================================= */
+
+.midnight-login-card {
+    width: 100%;
+    max-width: 440px;
+    position: relative;
+    z-index: 1;
+}
+
+.midnight-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(255,255,255,0.15);
+    padding-bottom: 18px;
+}
+
+.midnight-card-label {
+    color: #D6B77A;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+}
+
+.midnight-card-number {
+    color: #8493A1;
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+
+/* =========================================
+   FORM HEADING
+========================================= */
+
+.midnight-login-heading {
+    margin: 48px 0 38px;
+}
+
+.midnight-login-heading > span {
+    color: #C98263;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+}
+
+.midnight-login-heading h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(42px, 4vw, 54px);
+    font-weight: 400;
+    line-height: 1.12;
+    letter-spacing: -1px;
+    margin: 17px 0;
+    color: #F7F5EF;
+}
+
+.midnight-login-heading h2 em {
+    color: #D6B77A;
+    font-weight: 400;
+}
+
+.midnight-login-heading p {
+    color: #A9B7C5;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   INPUT FIELDS
+========================================= */
+
+.midnight-input-group {
+    margin-bottom: 25px;
+}
+
+.midnight-input-group label {
+    display: block;
+    margin-bottom: 10px;
+    color: #D5DCE2;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.midnight-input-group input {
+    width: 100%;
+    height: 51px;
+    padding: 0 15px;
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.18);
+    border-radius: 3px;
+    outline: none;
+    color: #FFFFFF;
+    font-size: 13px;
+    box-sizing: border-box;
+    transition: all 0.3s ease;
+}
+
+.midnight-input-group input::placeholder {
+    color: #8997A5;
+}
+
+.midnight-input-group input:focus {
+    border-color: #D6B77A;
+    box-shadow: 0 0 0 3px rgba(214,183,122,0.08);
+}
+
+
+/* =========================================
+   PASSWORD FIELD
+========================================= */
+
+.midnight-password-wrapper {
+    display: flex;
+    align-items: center;
+    border: 1px solid rgba(255,255,255,0.18);
+    background: rgba(255,255,255,0.06);
+    border-radius: 3px;
+    transition: all 0.3s ease;
+}
+
+.midnight-password-wrapper:focus-within {
+    border-color: #D6B77A;
+    box-shadow: 0 0 0 3px rgba(214,183,122,0.08);
+}
+
+.midnight-password-wrapper input {
+    flex: 1;
+    min-width: 0;
+    border: none;
+    background: transparent;
+    box-shadow: none;
+}
+
+.midnight-password-wrapper input:focus {
+    border: none;
+    box-shadow: none;
+}
+
+.midnight-password-toggle {
+    padding: 12px;
+    border: none;
+    background: transparent;
+    color: #D6B77A;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    cursor: pointer;
+}
+
+.midnight-password-toggle:hover {
+    color: #FFFFFF;
+}
+
+
+/* =========================================
+   SIGN IN BUTTON
+========================================= */
+
+.midnight-signin-button {
+    width: 100%;
+    height: 53px;
+    margin-top: 10px;
+    padding: 0 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #D6B77A;
+    border: 1px solid #D6B77A;
+    border-radius: 3px;
+    color: #17283F;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.midnight-button-arrow {
+    font-size: 19px;
+    transition: transform 0.3s ease;
+}
+
+.midnight-signin-button:hover {
+    background: #C98263;
+    border-color: #C98263;
+    color: #FFFFFF;
+}
+
+.midnight-signin-button:hover .midnight-button-arrow {
+    transform: translateX(5px);
+}
+
+
+/* =========================================
+   CARD FOOTER
+========================================= */
+
+.midnight-card-footer {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    border-top: 1px solid rgba(255,255,255,0.15);
+    margin-top: 42px;
+    padding-top: 25px;
+}
+
+.midnight-footer-symbol {
+    font-family: Georgia, serif;
+    font-size: 32px;
+    color: #D6B77A;
+    font-style: italic;
+}
+
+.midnight-card-footer p {
+    color: #A9B7C5;
+    font-size: 10px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+
+/* Copyright */
+
+.midnight-copyright {
+    position: relative;
+    z-index: 1;
+    margin-top: 45px;
+    color: #8493A1;
+    font-size: 8px;
+    letter-spacing: 2px;
+}
+
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+.midnight-signin-button:focus-visible,
+.midnight-password-toggle:focus-visible {
+    outline: 2px solid #FFFFFF;
+    outline-offset: 4px;
+}
+
+
+/* =========================================
+   DESKTOP - NO SCROLL
+========================================= */
+
+@media (min-width: 992px) {
+
+    .midnight-login-page {
+        height: 100vh;
+        height: 100svh;
+        min-height: 0;
+        overflow: hidden;
+    }
+
+    .midnight-header {
+        flex-shrink: 0;
+    }
+
+    .midnight-main {
+        height: calc(100vh - 82px);
+        height: calc(100svh - 82px);
+        min-height: 0;
+        flex: 1;
+    }
+
+    .midnight-showcase,
+    .midnight-login-section {
+        min-height: 0;
+        padding-top: 25px;
+        padding-bottom: 25px;
+    }
+
+    .midnight-showcase h1 {
+        font-size: clamp(40px, 3.8vw, 58px);
+        margin: 20px 0 12px;
+    }
+
+    .midnight-book-display {
+        margin: 30px 0 25px;
+    }
+
+    .midnight-book {
+        height: 125px;
+    }
+
+    .midnight-book-two {
+        height: 145px;
+    }
+
+    .midnight-login-heading {
+        margin: 30px 0 25px;
+    }
+
+    .midnight-login-heading h2 {
+        font-size: 43px;
+    }
+
+    .midnight-login-heading p {
+        margin-bottom: 0;
+    }
+
+    .midnight-input-group {
+        margin-bottom: 18px;
+    }
+
+    .midnight-input-group input {
+        height: 46px;
+    }
+
+    .midnight-signin-button {
+        height: 48px;
+    }
+
+    .midnight-card-footer {
+        margin-top: 25px;
+        padding-top: 17px;
+    }
+
+    .midnight-copyright {
+        margin-top: 20px;
+    }
+
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 991px) {
+
+    .midnight-header {
+        background: #F7F5EF;
+    }
+
+    .midnight-header-right {
+        color: #85877F;
+    }
+
+    .midnight-header-right a {
+        color: #C16F4F;
+    }
+
+    .midnight-main {
+        grid-template-columns: 1fr;
+    }
+
+    .midnight-showcase {
+        min-height: 620px;
+        padding: 55px 10%;
+    }
+
+    .midnight-showcase-content {
+        max-width: 600px;
+    }
+
+    .midnight-login-section {
+        min-height: 650px;
+        padding: 65px 8%;
+    }
+
+    .midnight-login-card {
+        max-width: 480px;
+    }
+
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 576px) {
+
+    .midnight-header {
+        height: 70px;
+        min-height: 70px;
+        padding: 0 20px;
+    }
+
+    .midnight-logo {
+        font-size: 19px;
+    }
+
+    .midnight-header-right {
+        gap: 8px;
+        font-size: 7px;
+    }
+
+    .midnight-main {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .midnight-showcase {
+        min-height: 520px;
+        padding: 45px 25px;
+    }
+
+    .midnight-showcase h1 {
+        font-size: 47px;
+    }
+
+    .midnight-description {
+        font-size: 12px;
+    }
+
+    .midnight-book-display {
+        justify-content: center;
+        gap: 10px;
+        margin: 40px 0;
+        padding: 0;
+    }
+
+    .midnight-book {
+        width: 90px;
+        height: 125px;
+        padding: 9px 7px;
+    }
+
+    .midnight-book-two {
+        height: 145px;
+    }
+
+    .midnight-book strong {
+        font-size: 12px;
+    }
+
+    .midnight-book span {
+        font-size: 6px;
+    }
+
+    .midnight-book small {
+        font-size: 5px;
+    }
+
+    .midnight-showcase-footer {
+        font-size: 7px;
+        letter-spacing: 1px;
+    }
+
+    .midnight-login-section {
+        min-height: 600px;
+        padding: 55px 25px;
+    }
+
+    .midnight-login-heading {
+        margin: 38px 0 32px;
+    }
+
+    .midnight-login-heading h2 {
+        font-size: 43px;
+    }
+
+    .midnight-input-group {
+        margin-bottom: 21px;
+    }
+
+    .midnight-card-footer {
+        margin-top: 32px;
+    }
+
+    .midnight-copyright {
+        margin-top: 35px;
+    }
+
+}
+
+
+/* =========================================
+   EXTRA SMALL MOBILE
+========================================= */
+
+@media (max-width: 360px) {
+
+    .midnight-header {
+        padding: 0 14px;
+    }
+
+    .midnight-header-right {
+        font-size: 6px;
+        gap: 6px;
+    }
+
+    .midnight-showcase {
+        padding: 40px 18px;
+    }
+
+    .midnight-showcase h1 {
+        font-size: 40px;
+    }
+
+    .midnight-book-display {
+        gap: 8px;
+    }
+
+    .midnight-book {
+        width: 82px;
+        height: 112px;
+    }
+
+    .midnight-book-two {
+        height: 130px;
+    }
+
+    .midnight-login-section {
+        padding: 45px 18px;
+    }
+
+    .midnight-login-heading h2 {
+        font-size: 38px;
+    }
+
+}
