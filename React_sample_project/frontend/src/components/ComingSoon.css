@@ -1,0 +1,473 @@
+/* =====================================
+   BOOKHAVEN - UNDER DEVELOPMENT
+===================================== */
+
+.under-development-page {
+    min-height: 100vh;
+    background: #F7F5EF;
+    color: #17283F;
+    font-family: 'Inter', 'Segoe UI', sans-serif;
+}
+
+
+/* =====================================
+   MAIN LAYOUT
+===================================== */
+
+.development-main {
+    min-height: calc(100vh - 78px);
+    display: grid;
+    grid-template-columns: 1fr 0.95fr;
+}
+
+
+/* =====================================
+   LEFT CONTENT
+===================================== */
+
+.development-content {
+    padding: 55px 9% 35px 13%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    position: relative;
+}
+
+.development-top-label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+    color: #898B84;
+}
+
+.development-label-line {
+    width: 25px;
+    height: 2px;
+    background: #C16F4F;
+}
+
+
+/* Status badge */
+
+.development-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 48px;
+    padding: 11px 15px;
+    background: rgba(217,130,91,0.12);
+    border: 1px solid rgba(217,130,91,0.3);
+    border-radius: 3px;
+    color: #AD6549;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1.2px;
+}
+
+.development-live-dot {
+    width: 8px;
+    height: 8px;
+    background: #D9825B;
+    border-radius: 50%;
+    box-shadow: 0 0 0 4px rgba(217,130,91,0.13);
+}
+
+
+/* Heading */
+
+.development-content h1 {
+    max-width: 560px;
+    font-family: Georgia, serif;
+    font-size: clamp(43px, 4.3vw, 64px);
+    font-weight: 400;
+    line-height: 1.12;
+    letter-spacing: -1.8px;
+    margin: 30px 0 20px;
+}
+
+.development-description {
+    max-width: 420px;
+    color: #85877F;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+
+/* Information */
+
+.development-info {
+    display: flex;
+    align-items: flex-start;
+    gap: 13px;
+    margin-top: 27px;
+}
+
+.development-info-icon {
+    width: 25px;
+    height: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid #D6B77A;
+    border-radius: 50%;
+    color: #B88D43;
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 14px;
+    flex-shrink: 0;
+}
+
+.development-info strong {
+    font-size: 11px;
+    color: #17283F;
+}
+
+.development-info p {
+    max-width: 300px;
+    color: #92938B;
+    font-size: 10px;
+    line-height: 1.7;
+    margin: 5px 0 0;
+}
+
+
+/* Button */
+
+.development-button {
+    min-width: 225px;
+    min-height: 51px;
+    padding: 0 18px;
+    margin-top: 30px;
+    display: inline-flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    background: #17283F;
+    border: 1px solid #17283F;
+    border-radius: 3px;
+    color: #FFFFFF;
+    text-decoration: none;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.1px;
+    transition: all 0.3s ease;
+}
+
+.development-button:hover {
+    background: #C16F4F;
+    border-color: #C16F4F;
+    color: #FFFFFF;
+}
+
+.development-button span {
+    font-size: 19px;
+    transition: transform 0.3s ease;
+}
+
+.development-button:hover span {
+    transform: translateX(5px);
+}
+
+
+/* Bottom note */
+
+.development-bottom-note {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 55px;
+    color: #A5A49A;
+    font-size: 8px;
+    letter-spacing: 1.5px;
+}
+
+
+/* =====================================
+   RIGHT VISUAL
+===================================== */
+
+.development-visual {
+    min-height: 600px;
+    padding: 30px 8%;
+    background: #EEEAE1;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.visual-top,
+.visual-bottom {
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    z-index: 2;
+    color: #85877F;
+    font-size: 8px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+
+/* Background decoration */
+
+.visual-decoration {
+    position: absolute;
+    border: 1px solid rgba(23,40,63,0.06);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.visual-decoration-one {
+    width: 580px;
+    height: 580px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.visual-decoration-two {
+    width: 430px;
+    height: 430px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+
+/* =====================================
+   DEVELOPMENT POSTER
+===================================== */
+
+.development-poster {
+    width: 100%;
+    max-width: 450px;
+    min-height: 430px;
+    margin: 30px auto;
+    padding: 24px 30px;
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background: #17283F;
+    color: #F7F5EF;
+    box-shadow: 15px 20px 40px rgba(23,40,63,0.15);
+    overflow: hidden;
+}
+
+
+/* Poster details */
+
+.poster-top,
+.poster-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 8px;
+    font-weight: 700;
+    letter-spacing: 1.4px;
+}
+
+.poster-top {
+    color: #A9B7C5;
+    padding-bottom: 17px;
+    border-bottom: 1px solid rgba(255,255,255,0.15);
+}
+
+
+/* Poster main */
+
+.poster-content {
+    padding: 20px 0;
+}
+
+.poster-eyebrow {
+    color: #D6B77A;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.poster-content h2 {
+    display: flex;
+    flex-direction: column;
+    font-family: Georgia, serif;
+    font-size: clamp(36px, 4vw, 52px);
+    font-weight: 400;
+    line-height: 1.1;
+    letter-spacing: -1px;
+    margin: 20px 0;
+}
+
+.poster-content h2 span {
+    color: #D6B77A;
+    font-style: italic;
+}
+
+
+/* Divider */
+
+.poster-divider {
+    width: 55px;
+    height: 3px;
+    margin: 25px 0;
+    background: #C16F4F;
+}
+
+
+/* Coming soon */
+
+.poster-coming {
+    display: flex;
+    flex-direction: column;
+    font-size: 34px;
+    font-weight: 800;
+    letter-spacing: 4px;
+    line-height: 1.2;
+}
+
+.poster-coming span:last-child {
+    color: #D9825B;
+}
+
+.poster-dot {
+    color: #D6B77A;
+}
+
+
+/* Poster footer */
+
+.poster-bottom {
+    color: #A9B7C5;
+    padding-top: 17px;
+    border-top: 1px solid rgba(255,255,255,0.15);
+}
+
+.poster-bottom div {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.poster-status-dot {
+    width: 7px;
+    height: 7px;
+    background: #D9825B;
+    border-radius: 50%;
+}
+
+
+/* =====================================
+   TABLET
+===================================== */
+
+@media (max-width: 991px) {
+
+    .development-main {
+        grid-template-columns: 1fr;
+    }
+
+    .development-content {
+        min-height: 500px;
+        padding: 65px 9%;
+    }
+
+    .development-visual {
+        min-height: 600px;
+    }
+
+}
+
+
+/* =====================================
+   MOBILE
+===================================== */
+
+@media (max-width: 576px) {
+
+    .development-content {
+        min-height: 480px;
+        padding: 50px 24px;
+    }
+
+    .development-badge {
+        margin-top: 35px;
+        font-size: 8px;
+    }
+
+    .development-content h1 {
+        font-size: 43px;
+    }
+
+    .development-description {
+        font-size: 12px;
+    }
+
+    .development-bottom-note {
+        margin-top: 40px;
+    }
+
+    .development-visual {
+        min-height: 500px;
+        padding: 25px 18px;
+    }
+
+    .development-poster {
+        min-height: 380px;
+        padding: 22px;
+    }
+
+    .poster-content h2 {
+        font-size: 40px;
+    }
+
+    .poster-coming {
+        font-size: 29px;
+    }
+
+}
+
+
+/* =====================================
+   SHORT SCREENS
+===================================== */
+
+@media (min-width: 992px) and (max-height: 750px) {
+
+    .development-content {
+        padding-top: 30px;
+        padding-bottom: 25px;
+    }
+
+    .development-badge {
+        margin-top: 28px;
+    }
+
+    .development-content h1 {
+        margin: 20px 0 14px;
+        font-size: 48px;
+    }
+
+    .development-info {
+        margin-top: 17px;
+    }
+
+    .development-button {
+        margin-top: 20px;
+    }
+
+    .development-bottom-note {
+        margin-top: 25px;
+    }
+
+    .development-poster {
+        min-height: 350px;
+    }
+
+}
