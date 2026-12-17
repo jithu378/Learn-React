@@ -3,6 +3,8 @@ import {BrowserRouter,Routes,Route} from "react-router-dom"
 import Register from './components/Register'
 import Login from './components/Login'
 import ViewBooks from './components/ViewBook'
+import StoreNavbar from "./components/StoreNavbar";
+import ComingSoon from "./components/ComingSoon";
 
 function App() {
   return (
