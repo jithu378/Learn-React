@@ -4,6 +4,7 @@ import Register from "./components/Register";
 import Login from "./components/Login";
 import ViewBooks from "./components/ViewBook";
 import ComingSoon from "./components/ComingSoon";
+import AddBook from "./components/addBook";
 
 function App() {
 
@@ -13,6 +14,7 @@ function App() {
                 <Route path="/" element={<Register />} />
                 <Route path="/login" element={<Login />} />
                 <Route path="/viewBooks" element={<ViewBooks />} />
+                <Route path="/addBooks" element={<AddBook />} />
                 <Route path="/categories" element={<ComingSoon />} />
                 <Route path="/about" element={<ComingSoon />} />
                 <Route path="/contact" element={<ComingSoon />} />

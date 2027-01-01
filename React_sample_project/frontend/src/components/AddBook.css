@@ -1,0 +1,263 @@
+/* =====================================
+   BOOKHAVEN - ADD BOOK
+===================================== */
+
+.addbook-page {
+    min-height: 100vh;
+    background: #F7F5EF;
+    padding: 55px 7%;
+    font-family: 'Inter', 'Segoe UI', sans-serif;
+    color: #17283F;
+}
+
+.addbook-container {
+    max-width: 1150px;
+    margin: auto;
+}
+
+
+/* HEADER */
+
+.addbook-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.addbook-eyebrow {
+    color: #C16F4F;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.addbook-header h1 {
+    font-family: Georgia, serif;
+    font-size: 45px;
+    font-weight: 400;
+    margin: 15px 0 8px;
+}
+
+.addbook-header h1 em {
+    color: #C16F4F;
+}
+
+.addbook-header p {
+    color: #85877F;
+    font-size: 13px;
+}
+
+.addbook-back {
+    color: #C16F4F;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-decoration: none;
+    padding-bottom: 5px;
+}
+
+
+/* FORM */
+
+.addbook-form {
+    display: grid;
+    grid-template-columns: 1.5fr 0.8fr;
+    gap: 55px;
+    background: #FFFEFA;
+    border: 1px solid #E5E2D9;
+    padding: 45px;
+    border-radius: 5px;
+    box-shadow: 0 12px 35px rgba(23,40,63,0.04);
+}
+
+.addbook-fields {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.addbook-field label {
+    display: block;
+    margin-bottom: 9px;
+    color: #454A42;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.3px;
+}
+
+.addbook-field input {
+    width: 100%;
+    height: 49px;
+    padding: 0 14px;
+    background: #FFFEFA;
+    border: 1px solid #DEDED5;
+    border-radius: 3px;
+    outline: none;
+    color: #17283F;
+    font-size: 13px;
+    box-sizing: border-box;
+}
+
+.addbook-field input:focus {
+    border-color: #C16F4F;
+    box-shadow: 0 0 0 3px rgba(193,111,79,0.09);
+}
+
+.addbook-field input::placeholder {
+    color: #AAA99F;
+}
+
+
+/* PRICE AND STOCK */
+
+.addbook-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+
+/* IMAGE PREVIEW */
+
+.addbook-preview {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: #EEEAE1;
+    padding: 25px;
+    min-height: 300px;
+}
+
+.preview-label {
+    align-self: flex-start;
+    font-size: 8px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    color: #85877F;
+}
+
+.addbook-preview img {
+    width: 170px;
+    height: 225px;
+    margin: 20px 0;
+    object-fit: cover;
+    box-shadow: 8px 12px 25px rgba(23,40,63,0.15);
+}
+
+.preview-placeholder {
+    width: 170px;
+    height: 225px;
+    margin: 20px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: #17283F;
+    color: #D6B77A;
+    box-shadow: 8px 12px 25px rgba(23,40,63,0.15);
+}
+
+.preview-placeholder span {
+    font-family: Georgia, serif;
+    font-size: 65px;
+    font-style: italic;
+}
+
+.preview-placeholder p {
+    font-size: 8px;
+    letter-spacing: 1.5px;
+}
+
+.addbook-preview small {
+    color: #92938B;
+    font-size: 10px;
+    text-align: center;
+}
+
+
+/* BUTTON */
+
+.addbook-submit {
+    width: 100%;
+    height: 52px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 18px;
+    background: #17283F;
+    border: 1px solid #17283F;
+    border-radius: 3px;
+    color: #FFFFFF;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.addbook-submit:hover {
+    background: #C16F4F;
+    border-color: #C16F4F;
+}
+
+.addbook-submit:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.addbook-submit span {
+    font-size: 18px;
+}
+
+
+/* =====================================
+   TABLET
+===================================== */
+
+@media (max-width: 900px) {
+
+    .addbook-form {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .addbook-preview {
+        min-height: 350px;
+    }
+
+}
+
+
+/* =====================================
+   MOBILE
+===================================== */
+
+@media (max-width: 576px) {
+
+    .addbook-page {
+        padding: 35px 18px;
+    }
+
+    .addbook-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .addbook-header h1 {
+        font-size: 36px;
+    }
+
+    .addbook-form {
+        padding: 23px 18px;
+        gap: 30px;
+    }
+
+    .addbook-row {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+}
